@@ -34,4 +34,6 @@ In Settings, Pages: "Deploy from a branch", ramo `main`, cartella `/ (root)`. Og
 
 ## Da ricordare
 - I ritratti sono interpretazioni fatte a memoria, non ricavate da foto
-- I versi sono di canzoni protette: per l'uso pubblico verifica i diritti con SIAE o con un legale
+
+## Diritti
+I versi citati appartengono ai rispettivi autori, editori e aventi diritto. Sono riportati in forma di breve citazione, con titolo, autore e anno, in un progetto personale, gratuito e senza pubblicità. Questo progetto non è affiliato agli artisti né approvato da loro.

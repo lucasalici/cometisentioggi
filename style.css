@@ -43,6 +43,7 @@ body.ask #moods { display: grid; }
 #moods [data-m=poetica] { background: #7FD6C2; }
 #moods [data-m=motivazionale] { background: #FFC531; }
 body.ask #home p { display: none; }
+#home small { display: block; margin-top: 6px; font-size: 13px; }
 #home p {
   position: absolute; left: 0; right: 0; bottom: calc(26px + env(safe-area-inset-bottom)); margin: auto; width: max-content; max-width: 86vw;
   padding: 10px 20px; border-radius: 26px; background: #FFD84D; color: #2D0E22; text-align: center;
@@ -104,3 +105,8 @@ nav button:disabled { opacity: .4; cursor: default; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 @media (max-width: 359px) { nav { gap: 6px; } nav button, nav a { font-size: 15px; } #back { width: 48px; } }
+
+/* telefono in orizzontale: il riquadro va nell'angolo, lontano dal cerchio */
+@media (orientation: landscape) and (max-height: 500px) {
+  #home p { left: calc(14px + env(safe-area-inset-left)); right: auto; margin: 0; padding: 10px 14px; max-width: clamp(150px, 50vw - 160px, 250px); }
+}
