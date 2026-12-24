@@ -1,7 +1,40 @@
 # Come ti senti oggi?
 
-Premi il cuore della chitarra: le corde suonano davvero.
+### Una chitarra, quattro voglie, 1.160 versi di cantautori italiani.
 
-**[Apri il sito](https://lucasalici.github.io/cometisentioggi/)**
+Premi il cuore della chitarra: le corde suonano davvero. Poi scegli di cosa hai voglia — amare, pensare, sognare, ripartire — e arriva un verso di un cantautore o di una cantautrice italiana, con un ritratto disegnato dal vivo a colori piatti e un arpeggio sotto.
+
+**[Provalo qui](https://lucasalici.github.io/cometisentioggi/)**
+
+## Cosa fa
+
+- **Suona:** ogni corda risponde al tocco; il suono nasce nel browser con la Web Audio API.
+- **Risponde:** raccoglie 1.160 citazioni di 116 artisti, dal 1939 al 2025, ciascuna accompagnata da una nota sul suo significato.
+- **Disegna:** il ritratto cambia palette e paesaggio — mare, luna, stelle, vento — in base alle parole del verso.
+- **Salva:** esporta l'immagine in formato 4:5, pronta per Instagram.
+- **Fa ascoltare:** apre la ricerca della canzone su YouTube.
+- **Si installa:** funziona come app sul telefono, senza passare da uno store.
+
+La citazione del giorno è la stessa per tutti fino a mezzanotte.
+
+## Com'è fatto
+
+HTML, CSS e JavaScript, senza framework e senza server. La grafica viene disegnata nel canvas del browser e il progetto è pubblicato su GitHub Pages.
+
+- `data/quotes.json` contiene le citazioni.
+- `archivio/` raccoglie l'antologia completa in Markdown e l'indice degli artisti.
+- `strumenti/` contiene gli script per rigenerare i dati e le icone.
+
+Per provarlo in locale basta avviare un piccolo server statico, per esempio con `python3 -m http.server`, perché le citazioni vengono caricate con `fetch`.
+
+## Note
 
 I versi appartengono ai rispettivi autori ed editori.
+
+## La filosofia
+
+Ogni progetto parte da idee mie. Poi le porto a più AI per lo sviluppo delle applicazioni, mettendo a confronto approcci e soluzioni differenti.
+
+Le scelte editoriali e la direzione artistica restano mie. E anche il gusto nel realizzare qualcosa che, da solo, non sarei riuscito a fare.
+
+Le AI mi servono per provare, discutere e costruire.
