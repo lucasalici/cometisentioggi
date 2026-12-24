@@ -1,4 +1,4 @@
-"""Legge archivio/citazioni-cantautori-1160.md e riscrive sito/data/quotes.json.
+"""Legge archivio/citazioni-cantautori-1160.md e riscrive data/quotes.json.
 Uso: python3 strumenti/importa_citazioni.py"""
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
@@ -19,4 +19,4 @@ out=[dict(id=r['id'],autore=r['autore'],canzone=ty(r['canzone']),anno=r['anno'],
 assert [r['id'] for r in out]==list(range(1,len(out)+1)); assert all(r['nota'] and r['citazione'] for r in out)
 c=collections.Counter(r['autore'] for r in out); print(len(out),'citazioni,',len(c),'artisti')
 print(collections.Counter(t for r in out for t in r['temi']),max(len(r['citazione']) for r in out),max(len(r['nota']) for r in out))
-open(ROOT/'sito/data/quotes.json','w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(r,ensure_ascii=False) for r in out)+'\n]\n')
+open(ROOT/'data/quotes.json','w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(r,ensure_ascii=False) for r in out)+'\n]\n')
