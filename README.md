@@ -1,3 +1,5 @@
+[![Una chitarra a colori piatti con la scritta Come ti senti oggi?](anteprima.png)](https://lucasalici.github.io/cometisentioggi/)
+
 # Come ti senti oggi?
 
 ### Una chitarra, quattro voglie, 1.160 versi di cantautori italiani.
