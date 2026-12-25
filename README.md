@@ -43,6 +43,10 @@ Le AI mi servono per provare, discutere e costruire.
 
 ## Licenza
 
-Il codice è con licenza MIT. I versi restano dei rispettivi autori ed editori e non sono coperti dalla licenza; i ritratti e le immagini hanno tutti i diritti riservati. Il dettaglio è nel file [LICENSE](LICENSE).
+Il codice è con licenza GPL-3.0 o successiva (file [LICENSE](LICENSE)).
+
+I ritratti e le immagini (cartella `ritratti/`, `anteprima.png`, icone) sono con licenza CC BY-SA 4.0 (file [LICENSE-CONTENUTI](LICENSE-CONTENUTI)).
+
+I versi (`data/quotes.json` e `archivio/`) restano dei rispettivi autori ed editori e non sono coperti da nessuna di queste licenze.
 
 Un progetto di [Luca Salici](https://www.lucasalici.it/).
