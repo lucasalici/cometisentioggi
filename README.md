@@ -2,7 +2,7 @@
 
 # Come ti senti oggi?
 
-### Una chitarra, quattro voglie, 1.160 versi di cantautori italiani.
+### Una chitarra, quattro voglie e tanti versi di cantautori italiani.
 
 Premi il cuore della chitarra: le corde suonano davvero. Poi scegli di cosa hai voglia — amare, pensare, sognare, ripartire — e arriva un verso di un cantautore o di una cantautrice italiana, con un ritratto disegnato dal vivo a colori piatti e un arpeggio sotto.
 
@@ -11,7 +11,7 @@ Premi il cuore della chitarra: le corde suonano davvero. Poi scegli di cosa hai 
 ## Cosa fa
 
 - **Suona:** ogni corda risponde al tocco; il suono nasce nel browser con la Web Audio API.
-- **Risponde:** raccoglie 1.160 citazioni di 116 artisti, dal 1939 al 2025, ciascuna accompagnata da una nota sul suo significato.
+- **Risponde:** raccoglie tante citazioni di 116 artisti, dal 1939 al 2025, ciascuna accompagnata da una nota sul suo significato.
 - **Disegna:** il ritratto cambia palette e paesaggio — mare, luna, stelle, vento — in base alle parole del verso.
 - **Salva:** esporta l'immagine in formato 4:5, pronta per Instagram.
 - **Fa ascoltare:** apre la ricerca della canzone su YouTube.
