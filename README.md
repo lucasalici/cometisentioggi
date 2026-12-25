@@ -41,4 +41,8 @@ Le scelte editoriali e la direzione artistica restano mie. E anche il gusto nel 
 
 Le AI mi servono per provare, discutere e costruire.
 
+## Licenza
+
+Il codice è con licenza MIT. I versi restano dei rispettivi autori ed editori e non sono coperti dalla licenza; i ritratti e le immagini hanno tutti i diritti riservati. Il dettaglio è nel file [LICENSE](LICENSE).
+
 Un progetto di [Luca Salici](https://www.lucasalici.it/).
