@@ -8,6 +8,8 @@ Premi il cuore della chitarra: le corde suonano davvero. Poi scegli di cosa hai 
 
 **[Provalo qui](https://lucasalici.github.io/cometisentioggi/)**
 
+Versione 0.90
+
 ## Cosa fa
 
 - Ogni corda risponde al tocco, e il suono nasce nel browser con la Web Audio API.
